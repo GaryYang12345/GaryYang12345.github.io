@@ -334,6 +334,7 @@ a:focus-visible {
   flex: 0 0 auto;
   flex-wrap: wrap;
   gap: 0.4rem;
+  max-width: 100%;
   padding-top: 0.075rem;
 }
 
@@ -348,6 +349,7 @@ a:focus-visible {
   height: 20px;
   margin: 0;
   max-width: none;
+  width: auto;
 }
 
 .publication-row__preview--phones {

@@ -88,8 +88,8 @@ redirect_from:
       <div class="product-heading">
         <h3 class="product-title"><a href="{{ '/projects/stashdock/' | relative_url }}"><img src="{{ '/images/projects/stashdock/icon.svg' | relative_url }}" alt="" width="20" height="16"><span>StashDock: Your Context Library for Any AI</span></a></h3>
         <div class="product-badges" aria-label="StashDock milestones">
-          <a href="https://github.com/StashDock/StashDock" aria-label="StashDock on GitHub, 500+ stars"><img src="{{ '/images/projects/stashdock/github-stars.svg' | relative_url }}" alt="GitHub stars: 500+" width="104" height="20"></a>
-          <a href="https://betterlaunch.app/p/stashdock" aria-label="StashDock, featured on BetterLaunch"><img src="{{ '/images/projects/stashdock/betterlaunch-featured.svg' | relative_url }}" alt="Better Launch: Featured" width="172" height="20"></a>
+          <a href="https://github.com/StashDock/StashDock" aria-label="StashDock on GitHub"><img src="https://img.shields.io/github/stars/StashDock/StashDock?style=flat&amp;label=Stars&amp;logo=github&amp;logoColor=white&amp;labelColor=30363d&amp;color=F4CB45&amp;cacheSeconds=300" alt="StashDock GitHub stars" height="20"></a>
+          <a href="https://betterlaunch.app/p/stashdock" aria-label="StashDock, number 2 of the week on BetterLaunch"><img src="{{ '/images/projects/stashdock/betterlaunch-featured.svg' | relative_url }}" alt="Better Launch: Weekly #2" width="188" height="20"></a>
         </div>
       </div>
       <p>StashDock is an AI-native, visualized personal context library for any AI. It brings scattered links, files, and prompts into a visual collection of reference cards that users can browse, organize, and bring directly into AI conversations.</p>

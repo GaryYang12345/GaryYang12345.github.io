@@ -343,7 +343,8 @@ a:focus-visible {
   border-radius: 3px;
 }
 
-.product-badges img {
+.product-badges img,
+.product-badges a > svg {
   box-shadow: none !important;
   display: block;
   height: 20px;

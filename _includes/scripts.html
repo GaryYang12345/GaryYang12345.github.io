@@ -1,6 +1,6 @@
 <script src="{{ base_path }}/assets/js/main.min.js"></script>
 {% if page.url == "/" %}
-<script src="{{ base_path }}/assets/js/github-stars.js" defer></script>
+<script src="{{ base_path }}/assets/js/github-stars.js?v={{ site.time | date: '%s' }}" defer></script>
 {% endif %}
 
 {% include analytics.html %}

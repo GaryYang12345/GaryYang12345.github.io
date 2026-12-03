@@ -4,30 +4,20 @@
 
   const countLabel = badge.querySelector("[data-github-stars-count]");
   const title = badge.querySelector("title");
-  const compactCount = new Intl.NumberFormat("en", {
-    notation: "compact",
-    maximumFractionDigits: 1
-  });
-  const roundedCount = new Intl.NumberFormat("en", {
-    notation: "compact",
-    maximumFractionDigits: 0
-  });
-
   async function updateStars() {
     try {
-      const response = await fetch("https://api.github.com/repos/StashDock/StashDock", {
+      const response = await fetch("https://img.shields.io/github/stars/StashDock/StashDock.json?cacheSeconds=300", {
         cache: "no-store",
         credentials: "omit",
         signal: AbortSignal.timeout(8000)
       });
       if (!response.ok) return;
 
-      const { stargazers_count: count } = await response.json();
-      if (!Number.isSafeInteger(count) || count < 0) return;
+      const { message, isError } = await response.json();
+      if (isError || typeof message !== "string" || !/^\d+(?:\.\d+)?[kMGTPE]?$/i.test(message)) return;
 
-      const label = compactCount.format(count);
-      countLabel.textContent = label.length <= 4 ? label : roundedCount.format(count);
-      title.textContent = count.toLocaleString("en") + " GitHub stars";
+      countLabel.textContent = message.length <= 4 ? message : message.replace(/\.\d+/, "");
+      title.textContent = message + " GitHub stars";
       badge.setAttribute("aria-label", title.textContent);
     } catch {
       // Keep the rendered count visible when live stats are unavailable.

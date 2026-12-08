@@ -127,7 +127,7 @@ redirect_from:
     </a>
     <div class="publication-row__body">
       <h3><a href="{{ '/projects/mcm-2026/' | relative_url }}">Dynamic Hybrid Lunar Logistics Optimization</a></h3>
-      <p>Led modeling and programming for an MCM 2026 Finalist team (top 1%), combining dynamic logistics simulation, Differential Evolution, Monte Carlo analysis, and sensitivity analysis.</p>
+      <p>Led modeling and programming for an MCM 2026 Finalist team (top 2%), combining dynamic logistics simulation, Differential Evolution, Monte Carlo analysis, and sensitivity analysis.</p>
       <div class="publication-links">
         <a href="{{ '/files/Paper.pdf' | relative_url }}">Paper</a>
         <a href="{{ '/projects/mcm-2026/' | relative_url }}">Project Page</a>
@@ -188,7 +188,7 @@ redirect_from:
   <ul>
     <li><span>Academic Performance Scholarship, CUHK-Shenzhen (top 8%)</span><time>2023–2024</time></li>
     <li><span>Dean's List, CUHK-Shenzhen</span><time>2023–2026</time></li>
-    <li><span>COMAP Mathematical Contest in Modeling, Finalist (top 1%)</span><time>2026</time></li>
+    <li><span>COMAP Mathematical Contest in Modeling, Finalist (top 2%)</span><time>2026</time></li>
     <li><span>China International College Students' Innovation Competition, Bronze Award</span><time>2025</time></li>
   </ul>
 </section>

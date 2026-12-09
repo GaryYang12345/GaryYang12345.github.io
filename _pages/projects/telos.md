@@ -14,7 +14,7 @@ title: "Telos"
   <p class="article-deck">Telos explores a different role for AI in education: not another answer box or reading-list generator, but a teaching-design system that turns a learning goal and fragmented sources into a course that can be opened and studied immediately.</p>
 
   <figure class="article-hero">
-    <img src="{{ '/images/projects/telos/landing.webp' | relative_url }}" alt="Telos landing page with a generated course preview">
+    <img src="{{ '/images/projects/telos/01-landing.png' | relative_url }}" alt="Telos landing page with a generated course preview" width="2880" height="1652">
     <figcaption>The product promise is a finished learning workspace rather than a collection of links.</figcaption>
   </figure>
 
@@ -30,22 +30,27 @@ title: "Telos"
   <h2>Goal-conditioned teaching</h2>
   <p>The same topic should look different for broad exploration, conceptual mastery, interview preparation, or academic research. A goal-configuration layer controls depth, prerequisites, emphasis, examples, and assessment before generation begins.</p>
 
+  <figure class="article-hero">
+    <img src="{{ '/images/projects/telos/02-create-task.png' | relative_url }}" alt="Telos course creation with a learning question, objectives, depth, and preferred sources" width="2880" height="1960" loading="lazy">
+    <figcaption>Define the learning goal, course depth, preferred sources, and supporting materials.</figcaption>
+  </figure>
+
   <div class="article-gallery article-gallery--wide">
     <figure>
-      <img src="{{ '/images/projects/telos/create-task.webp' | relative_url }}" alt="Telos task form for learning goals and preferred sources">
-      <figcaption>A task begins with the problem, learning objective, desired depth, and source preferences.</figcaption>
+      <img src="{{ '/images/projects/telos/03-workspace.png' | relative_url }}" alt="Telos course library with status filters, search, and learning objectives" width="2880" height="2032" loading="lazy">
+      <figcaption>Browse the course library and track generation progress.</figcaption>
     </figure>
     <figure>
-      <img src="{{ '/images/projects/telos/workspace.webp' | relative_url }}" alt="Telos learning workspace with generated courses">
-      <figcaption>The workspace tracks course generation and completed learning units.</figcaption>
+      <img src="{{ '/images/projects/telos/04-course-reader.png' | relative_url }}" alt="Telos course reader with chapter navigation, explanations, and code" width="2880" height="1960" loading="lazy">
+      <figcaption>Read structured chapters with explanations, examples, and code.</figcaption>
     </figure>
     <figure>
-      <img src="{{ '/images/projects/telos/course-reader.webp' | relative_url }}" alt="Telos course reader with chapters, code, and local navigation">
-      <figcaption>The reader combines chapter navigation, explanations, examples, and embedded media.</figcaption>
+      <img src="{{ '/images/projects/telos/05-embedded-video.png' | relative_url }}" alt="A captioned video embedded in a Telos course chapter" width="2880" height="1960" loading="lazy">
+      <figcaption>Watch supporting videos directly inside the course.</figcaption>
     </figure>
     <figure>
-      <img src="{{ '/images/projects/telos/embedded-video.webp' | relative_url }}" alt="Video embedded inside a Telos course chapter">
-      <figcaption>Useful external media is placed at the point where it supports the lesson.</figcaption>
+      <img src="{{ '/images/projects/telos/06-watch-the-course-get-made.png' | relative_url }}" alt="Telos course generation showing materials, chapters, sources, and writing progress" width="2880" height="1836" loading="lazy">
+      <figcaption>Follow how materials and sources become a complete course.</figcaption>
     </figure>
   </div>
 

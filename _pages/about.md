@@ -154,7 +154,7 @@ redirect_from:
 
   <article class="publication-row publication-row--compact">
     <a class="publication-row__preview" href="{{ '/projects/telos/' | relative_url }}">
-      <img src="{{ '/images/telos.png' | relative_url }}" alt="Telos learning workspace preview">
+      <img src="{{ '/images/projects/telos/01-landing.png' | relative_url }}" alt="Telos landing page with a course preview" width="2880" height="1652">
     </a>
     <div class="publication-row__body">
       <h3><a href="{{ '/projects/telos/' | relative_url }}">Telos: AI-Generated, Ready-to-Learn Courses</a></h3>

@@ -42,7 +42,7 @@ redirect_from:
     <li>
       <time datetime="2026-11">Nov 2026</time>
       <span aria-hidden="true">🥈</span>
-      <span>StashDock ranked <strong>#2</strong> on <a href="https://betterlaunch.app/leaderboard/weekly/2026/48">BetterLaunch’s weekly leaderboard</a>.</span>
+      <span><a href="https://github.com/StashDock/StashDock">StashDock</a> ranked <strong>#2</strong> on <a href="https://betterlaunch.app/leaderboard/weekly/2026/48">BetterLaunch’s weekly leaderboard</a>.</span>
     </li>
     <li>
       <time datetime="2026-05-08">May 8, 2026</time>

@@ -11,7 +11,7 @@ redirect_from:
     <h1>Geyi Yang <span>杨戈易</span></h1>
     <p>Hi, I am Geyi Yang, also known as Gary. I am an undergraduate researcher in Computer Engineering at <a href="https://www.cuhk.edu.cn/en">The Chinese University of Hong Kong, Shenzhen</a> (CUHK-Shenzhen), and was a GLOBE Program visiting student in Computer Science at <a href="https://www.berkeley.edu/">UC Berkeley</a> in Spring 2026. I am currently advised by <a href="https://daizhongxiang.github.io/index.html">Prof. Zhongxiang Dai</a>.</p>
     <p>I am broadly interested in <strong>LLM-based agents, GUI agents, self-improving agentic systems, harness optimization, and retrieval-augmented generation (RAG)</strong>. My previous work also covers LLM post-training and dataset construction.</p>
-    <p>Alongside research, I launched <a href="https://stashdock.app">StashDock</a>, an AI-native, visualized personal context library for any AI. It has earned <a href="https://github.com/StashDock/StashDock">800+ GitHub stars</a> and ranked <a href="https://betterlaunch.app/p/stashdock">#2 on BetterLaunch’s weekly leaderboard</a>.</p>
+    <p>Alongside research, I launched <a href="https://stashdock.app">StashDock</a>, an AI-native, visualized personal context library for any AI. It has earned <a href="https://github.com/StashDock/StashDock">1,000+ GitHub stars</a> and ranked <a href="https://betterlaunch.app/leaderboard/weekly/2026/48">#2 on BetterLaunch’s weekly leaderboard</a>.</p>
     <nav class="profile-links" aria-label="Profile links">
       <a href="mailto:123090721@link.cuhk.edu.cn"><i class="fas fa-envelope" aria-hidden="true"></i>Email</a>
       <a href="https://github.com/GaryYang12345"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>
@@ -24,6 +24,32 @@ redirect_from:
 <section id="research" class="home-section">
   <h2>Research</h2>
   <p>More recently, I have become particularly interested in <strong>self-improving agentic systems</strong>, especially how agents can turn their own execution traces, failures, and feedback into reliable improvements in future behavior. In <a href="{{ '/projects/gui-harvest/' | relative_url }}">GUI-HARVEST</a>, we show how GUI agents can use repeated runs of the same task to identify recurring failures and improve their inference-time harness without changing model weights.</p>
+</section>
+
+<section id="news" class="home-section">
+  <h2>News</h2>
+  <ul class="news-list">
+    <li>
+      <time datetime="2026-12">Dec 2026</time>
+      <span aria-hidden="true">🎉</span>
+      <span><a href="https://openreview.net/forum?id=AlV4DfcNd1">GUI-HARVEST</a> was accepted at <strong>ICLR&nbsp;2027</strong>!</span>
+    </li>
+    <li>
+      <time datetime="2026-12-09">Dec 9, 2026</time>
+      <span aria-hidden="true">⭐</span>
+      <span><a href="https://github.com/StashDock/StashDock">StashDock</a> surpassed <strong>1,000 GitHub stars</strong>!</span>
+    </li>
+    <li>
+      <time datetime="2026-11">Nov 2026</time>
+      <span aria-hidden="true">🥈</span>
+      <span>StashDock ranked <strong>#2</strong> on <a href="https://betterlaunch.app/leaderboard/weekly/2026/48">BetterLaunch’s weekly leaderboard</a>.</span>
+    </li>
+    <li>
+      <time datetime="2026-05-08">May 8, 2026</time>
+      <span aria-hidden="true">🏆</span>
+      <span>Our team earned a <strong>Finalist award (top&nbsp;2%)</strong> in <a href="{{ '/projects/mcm-2026/' | relative_url }}">MCM&nbsp;2026</a>.</span>
+    </li>
+  </ul>
 </section>
 
 <section class="home-section publications-section">
@@ -90,7 +116,7 @@ redirect_from:
         <h3 class="product-title"><a href="{{ '/projects/stashdock/' | relative_url }}"><img src="{{ '/images/projects/stashdock/icon.svg' | relative_url }}" alt="" width="20" height="16"><span>StashDock: Your Context Library for Any AI</span></a></h3>
         <div class="product-badges" aria-label="StashDock milestones">
           <a href="https://github.com/StashDock/StashDock" aria-label="StashDock on GitHub">{% include stashdock-stars.svg %}</a>
-          <a href="https://betterlaunch.app/p/stashdock" aria-label="StashDock, number 2 of the week on BetterLaunch"><img src="{{ '/images/projects/stashdock/betterlaunch-featured.svg' | relative_url }}" alt="Better Launch: Weekly #2" width="188" height="20"></a>
+          <a href="https://betterlaunch.app/leaderboard/weekly/2026/48" aria-label="StashDock, number 2 of the week on BetterLaunch"><img src="{{ '/images/projects/stashdock/betterlaunch-featured.svg' | relative_url }}" alt="Better Launch: Weekly #2" width="188" height="20"></a>
         </div>
       </div>
       <p>StashDock is an AI-native, visualized personal context library for any AI. It brings scattered links, files, and prompts into a visual collection of reference cards that users can browse, organize, and bring directly into AI conversations.</p>

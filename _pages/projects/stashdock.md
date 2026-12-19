@@ -6,7 +6,7 @@ excerpt: "An AI-native, visualized personal context library for any AI."
 
 <article class="project-detail">
   <p class="section-kicker"><img class="product-inline-mark" src="{{ '/images/projects/stashdock/icon.svg' | relative_url }}" alt="">Independent product · Sep. 2026 – Present</p>
-  <p class="paper-meta">Creator &amp; full-stack developer · Product design, UI/UX, engineering, and release</p>
+  <p class="paper-meta">Founder &amp; full-stack developer · Product design, UI/UX, engineering, and release</p>
   <div class="paper-actions">
     <a class="brand-link" href="https://stashdock.app"><i class="fas fa-globe" aria-hidden="true"></i>Website</a>
     <a class="brand-link" href="https://github.com/StashDock/StashDock"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>

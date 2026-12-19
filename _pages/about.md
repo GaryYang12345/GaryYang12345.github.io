@@ -120,7 +120,7 @@ redirect_from:
         </div>
       </div>
       <p>StashDock is an AI-native, visualized personal context library for any AI. It brings scattered links, files, and prompts into a visual collection of reference cards that users can browse, organize, and bring directly into AI conversations.</p>
-      <p class="publication-venue">Creator &amp; full-stack developer · Product design, engineering &amp; release · Sep. 2026 – Present</p>
+      <p class="publication-venue">Founder &amp; full-stack developer · Product design, engineering &amp; release · Sep. 2026 – Present</p>
       <div class="publication-links">
         <a href="https://stashdock.app">Website</a>
         <a href="https://github.com/StashDock/StashDock">GitHub</a>

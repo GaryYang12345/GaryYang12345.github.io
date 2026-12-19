@@ -23,11 +23,11 @@ redirect_from:
 
 <section id="research" class="home-section">
   <h2>Research</h2>
-  <p>More recently, I have become particularly interested in <strong>self-improving agentic systems</strong>, especially how agents can turn their own execution traces, failures, and feedback into reliable improvements in future behavior. My current work, <a href="{{ '/projects/gui-harvest/' | relative_url }}">GUI-HARVEST</a>, studies how repeated multimodal execution evidence can drive systematic, validated changes to a GUI agent's inference-time harness.</p>
+  <p>More recently, I have become particularly interested in <strong>self-improving agentic systems</strong>, especially how agents can turn their own execution traces, failures, and feedback into reliable improvements in future behavior. In <a href="{{ '/projects/gui-harvest/' | relative_url }}">GUI-HARVEST</a>, we show how GUI agents can use repeated runs of the same task to identify recurring failures and improve their inference-time harness without changing model weights.</p>
 </section>
 
 <section class="home-section publications-section">
-  <h2>Preprints</h2>
+  <h2>Publications</h2>
   <article class="publication-row">
     <a class="publication-row__preview" href="{{ '/projects/gui-harvest/' | relative_url }}">
       <img src="{{ '/images/projects/gui-harvest/workflow.png' | relative_url }}" alt="GUI-HARVEST workflow">
@@ -35,9 +35,10 @@ redirect_from:
     <div class="publication-row__body">
       <h3><a href="{{ '/projects/gui-harvest/' | relative_url }}">GUI-HARVEST: Self-Improving GUI Agents through Evidence-Driven Harness Evolution</a></h3>
       <p class="publication-authors"><strong>Geyi Yang</strong>, Zikun Qu, Xiang Li, Zhiyong Wang, Min Zhang, Shipei Zeng, and Zhongxiang Dai</p>
-      <p class="publication-venue"><em>Under review at ICLR 2027</em> · arXiv, 2026</p>
+      <p class="publication-venue"><em>Accepted at ICLR 2027</em></p>
       <div class="publication-links">
-        <a href="https://arxiv.org/abs/2610.00948v1">Paper</a>
+        <a href="https://openreview.net/forum?id=AlV4DfcNd1">OpenReview</a>
+        <a href="https://arxiv.org/abs/2610.00948">arXiv</a>
         <a href="https://huggingface.co/papers/2610.00948">HF Paper</a>
         <a href="https://github.com/GaryYang12345/GUI-HARVEST">GitHub</a>
         <a href="{{ '/projects/gui-harvest/' | relative_url }}">Project Page</a>

@@ -37,12 +37,12 @@ redirect_from:
     <li>
       <time datetime="2026-12-09">Dec 9, 2026</time>
       <span aria-hidden="true">⭐</span>
-      <span><a href="https://github.com/StashDock/StashDock">StashDock</a> surpassed <strong>1,000 GitHub stars</strong>!</span>
+      <span><a href="https://stashdock.app">StashDock</a> surpassed <strong>1,000 GitHub stars</strong>!</span>
     </li>
     <li>
       <time datetime="2026-11">Nov 2026</time>
       <span aria-hidden="true">🥈</span>
-      <span><a href="https://github.com/StashDock/StashDock">StashDock</a> ranked <strong>#2</strong> on <a href="https://betterlaunch.app/leaderboard/weekly/2026/48">BetterLaunch’s weekly leaderboard</a>.</span>
+      <span><a href="https://stashdock.app">StashDock</a> ranked <strong>#2</strong> on <a href="https://betterlaunch.app/leaderboard/weekly/2026/48">BetterLaunch’s weekly leaderboard</a>.</span>
     </li>
     <li>
       <time datetime="2026-05-08">May 8, 2026</time>
@@ -108,12 +108,12 @@ redirect_from:
 <section id="products" class="home-section">
   <h2>Products</h2>
   <article class="publication-row">
-    <a class="publication-row__preview publication-row__preview--cover" href="{{ '/projects/stashdock/' | relative_url }}">
+    <a class="publication-row__preview publication-row__preview--cover" href="https://stashdock.app">
       <img src="{{ '/images/projects/stashdock/hero.png' | relative_url }}" alt="StashDock — Your context library for any AI" width="1920" height="1080">
     </a>
     <div class="publication-row__body">
       <div class="product-heading">
-        <h3 class="product-title"><a href="{{ '/projects/stashdock/' | relative_url }}"><img src="{{ '/images/projects/stashdock/icon.svg' | relative_url }}" alt="" width="20" height="16"><span>StashDock: Your Context Library for Any AI</span></a></h3>
+        <h3 class="product-title"><a href="https://stashdock.app"><img src="{{ '/images/projects/stashdock/icon.svg' | relative_url }}" alt="" width="20" height="16"><span>StashDock: Your Context Library for Any AI</span></a></h3>
         <div class="product-badges" aria-label="StashDock milestones">
           <a href="https://github.com/StashDock/StashDock" aria-label="StashDock on GitHub">{% include stashdock-stars.svg %}</a>
           <a href="https://betterlaunch.app/leaderboard/weekly/2026/48" aria-label="StashDock, number 2 of the week on BetterLaunch"><img src="{{ '/images/projects/stashdock/betterlaunch-featured.svg' | relative_url }}" alt="Better Launch: Weekly #2" width="188" height="20"></a>
